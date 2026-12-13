@@ -1,0 +1,7 @@
+# 网络代理开关：一行插件 + 两个可省略的默认值。
+# 真正的状态存在 $DSH_HOME/.env 里，不在这里。
+- insert:
+    - id: proxy-switch
+      name: '@local/dsh-proxy-switch'
+      config:
+        url: 'http://127.0.0.1:7890'
